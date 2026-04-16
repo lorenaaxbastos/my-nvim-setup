@@ -1,0 +1,21 @@
+{
+  "Boilerplate HTML5": {
+    "prefix": "html5",
+    "body": [
+      "<!DOCTYPE html>",
+      "<html lang=\"pt-br\">",
+      "<head>",
+      "\t<meta charset=\"UTF-8\">",
+      "\t<meta http-equiv='X-UA-Compatible' content='IE=edge'>",
+      "\t<meta name='viewport' content='width=device-width, initial-scale=1.0'>",
+      "\t<title>$1</title>",
+      "\t<link rel=\"stylesheet\" href=\"css/style.css\">",
+      "</head>",
+      "<body>",
+      "\t$0",
+      "</body>",
+      "</html>"
+    ],
+    "description": "Generate HTML5 structure"
+  }
+}
